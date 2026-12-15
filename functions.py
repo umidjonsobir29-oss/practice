@@ -84,3 +84,18 @@ print("result8:", result8)
 
 result9 = cycle_to(destination="London")
 print("result9:", result9)
+
+
+print("==== Scope ====")
+
+b = 23  # 3
+# Define
+
+
+def calculate(a, b):  # 2
+    c = a+b  # 1
+    print(f"c value: {c}")
+
+
+# Call
+calculate(13, 37)
