@@ -58,3 +58,29 @@ print("result5:", result5)
 
 result6 = cycle("money")
 print("result6:", result6)
+
+
+print("==== Keyword & default arguments ====")
+
+# Define
+
+
+def give_greet(name, age):
+    print("give_greet is executed")
+    return f"HI {name}, you are {age} years old!"
+
+
+def cycle_to(destination, period="4.5 months"):
+    print("I started my journey")
+    return f"i will be cycling to {destination} and it will take around {period}"
+
+
+# Call
+result7 = give_greet(name="Andy", age=25)
+print("result7:", result7)
+
+result8 = cycle_to(destination="Dublin", period="5 months")
+print("result8:", result8)
+
+result9 = cycle_to(destination="London")
+print("result9:", result9)
