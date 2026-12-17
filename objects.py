@@ -33,7 +33,7 @@ car_dict = dict(name="Tayota", year=2026, electric=True)
 result = car_dict["name"]
 print("result:", result)
 
-
+"""
 try:
     print("passed here ")
     resulto = car_dict["origin"]
@@ -54,6 +54,31 @@ except KeyError as err:
     print("No origin state property found:", err)
 except AttributeError as err:
     print("No speed found:", err)
+else:
+    print("Executed succesfully without errors")
+finally:
+    print("Finally closing logic")
+
+
+try:
+    print("passed here ")
+    a = car_dict.speed
+    resulto = car_dict["origin"]
+    print("resulto:", resulto)
+except (KeyError,AttributeError)  as err:
+    print("ERROR:", err)
+else:
+    print("Executed succesfully without errors")
+finally:
+    print("Finally closing logic")
+"""
+try:
+    print("passed here ")
+    a = car_dict.speed
+    resulto = car_dict["origin"]
+    print("resulto:", resulto)
+except Exception as err:
+    print(" General ERROR:", err)
 else:
     print("Executed succesfully without errors")
 finally:
