@@ -26,3 +26,35 @@ print("result1:", result1)
 
 result2 = ceil(34.4)
 print("result2:", result2)
+
+
+print("==== Error handling system ====")
+car_dict = dict(name="Tayota", year=2026, electric=True)
+result = car_dict["name"]
+print("result:", result)
+
+
+try:
+    print("passed here ")
+    resulto = car_dict["origin"]
+    print("resulto:", resulto)
+except KeyError as err:
+    print("No origin state property found:", err)
+else:
+    print("Executed succesfully without errors")
+finally:
+    print("Finally closing logic")
+
+try:
+    print("passed here ")
+    a = car_dict.speed
+    resulto = car_dict["origin"]
+    print("resulto:", resulto)
+except KeyError as err:
+    print("No origin state property found:", err)
+except AttributeError as err:
+    print("No speed found:", err)
+else:
+    print("Executed succesfully without errors")
+finally:
+    print("Finally closing logic")

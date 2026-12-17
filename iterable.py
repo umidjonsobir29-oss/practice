@@ -28,7 +28,7 @@ hobby = person_obj.get("hobby")
 balance = person_obj.get("balance", 0)
 print(f"the name: {name}, hobby: {hobby} and balance {balance}")
 
-# name2 = person_obj["rugby"]
+# name2 = person_obj["hobby"]
 # print("name2:", name2)
 
 del person_obj["single"]
