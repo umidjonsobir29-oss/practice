@@ -7,3 +7,19 @@ function getReverse(str) {
 };
 const natija = getReverse("hello");
 console.log(natija);
+
+//  TASK-F
+// Yagona string argumentga ega findDoublers nomli function tuzing
+// Agar stringda bittadan ortiq bir xil harflar ishtirok etgan bo'lsa
+// true yokida false natija qaytarsin.
+function findDoublers(str) {
+    for (let i = 0; i < str.length; i++) {
+        if (str.indexOf(str[i]) !== i) {
+            return true;
+        }
+    }
+    return false;
+}
+
+console.log(findDoublers("hello")); // true
+console.log(findDoublers("world")); // false
