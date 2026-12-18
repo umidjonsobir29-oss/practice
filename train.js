@@ -23,3 +23,25 @@ function findDoublers(str) {
 
 console.log(findDoublers("hello")); // true
 console.log(findDoublers("world")); // false
+
+// TASK - K
+// Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1;
+
+
+function countVowels(str) {
+    let count = 0;
+    let vowels = "aeiou";
+
+    for (let letter of str.toLowerCase()) {
+        if (vowels.includes(letter)) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countVowels("string")); // 1
+console.log(countVowels("hello"));  // 2
+console.log(countVowels("apple"));  // 2
